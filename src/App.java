@@ -34,7 +34,7 @@ public class App {
 
     private static boolean isPalindromo(String text, int inicio, int fin) {
         if(inicio>=fin)
-            return false;
+            return true;
         if(text.charAt(inicio)!=text.charAt(fin))
             return false;
         return isPalindromo(text, inicio+1, fin-1);
